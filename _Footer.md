@@ -8,6 +8,7 @@ sudo apt-get install qtdeclarative5-dev
 sudo apt install qml-module-qtquick-controls2
 
 sudo apt-get install qtmultimedia5-dev 
+
 sudo apt-get install libqt5multimedia5-plugins
 
 
