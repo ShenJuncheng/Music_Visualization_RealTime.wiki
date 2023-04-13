@@ -32,5 +32,5 @@ cd build
 qmake ../ledAudio.pro
 make -j8
 make install
-./ledAudio
+sudo ./ledAudio
 ```
