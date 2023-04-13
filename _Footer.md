@@ -18,4 +18,6 @@ sudo apt-get install libqt5multimedia5-plugins
 sudo apt-get install libqt5charts5-dev
 
 sudo apt install lib*
+
+sudo apt install qml*
 ```
