@@ -1,6 +1,7 @@
 git clone https://github.com/ShenJuncheng/Music_Visualization_RealTime.git
 
 sudo apt-get install qt5-default
+
 sudo apt-get install qtcreator
 
 sudo apt-get install qtdeclarative5-dev
