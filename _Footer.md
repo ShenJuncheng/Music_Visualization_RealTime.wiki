@@ -21,3 +21,12 @@ sudo apt install lib*
 
 sudo apt install qml*
 ```
+
+```
+mkdir build
+cd build
+qmake ../ledAudio.pro
+make -j8
+make install
+./ledAudio
+```
