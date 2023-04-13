@@ -1,6 +1,10 @@
 
 ```
+cd Desktop
+
 git clone https://github.com/ShenJuncheng/Music_Visualization_RealTime.git
+
+cd /home/pi/Desktop/Music_Visualization_RealTime/src/ledAudio
 
 sudo apt-get install qt5-default
 
