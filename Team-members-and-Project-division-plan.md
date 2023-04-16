@@ -8,6 +8,7 @@
 
 You can visit these links to learn more about each team member and their contributions to the project.
 
+
 * 主要负责开发音频分析算法、音频可视化界面以及音频控制逻辑
 * 主要负责设计和制作带有声控感应功能的音频采集器，控制LED灯带的接口电路，以及设计外壳
 * 主要负责协调组员之间的工作进度，跟踪项目开发过程，管理项目资金预算，并定期报告项目进展情况。
