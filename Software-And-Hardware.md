@@ -8,5 +8,5 @@ raspberry pi
 led strip
 * The link between the light strip and the Raspberry Pi needs to be improved and version adaptation issues need to be considered in advance
 
-Sensors
+Audio Sensors
 * The sensitivity of the sensor must be included as a major consideration and a better sensor needs to be acquired.
