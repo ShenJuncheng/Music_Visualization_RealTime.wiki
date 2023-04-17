@@ -10,7 +10,7 @@ You can visit these links to learn more about each team member and their contrib
 
 
 * 📙 Mainly responsible for developing audio analysis algorithm, audio visualization interface and audio control logic; Unit test
-* 📓 Mainly responsible for testing and debugging the functions of audio collection, audio analysis, audio control and LED light strip display to ensure the reliability and stability of the project
+* 📓 Mainly responsible for testing and debugging the functions of audio collection, audio analysis, audio control and LED light strip display to ensure the reliability and stability of the project; wiki
 * 📔 Mainly responsible for brand image design and planning marketing activities, including making posters, promotional stickers, videos and other materials to expand user groups; managing project budget; wiki
 * 📒 Mainly responsible for coordinating the work progress among the team members, tracking the project development process, and regularly reporting the project progress; assisting in the selection and design of software and hardware; wiki
 
