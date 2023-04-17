@@ -1,7 +1,7 @@
 
 Welcome to the Music_Visualization_RealTime wiki!
 
-This is a device that can sense the rhythm of music and display it in the form of an LED light strip, including features such as pickup, atmosphere, melody, RGB colour control, voice control sensor, and audio spectrum. It can be presented in the form of neon lights, creating a unique visual effect.
+This is a device that can sense the rhythm of music and display it in the form of an [LED Light](https://github.com/ShenJuncheng/Music_Visualization_RealTime/blob/master/images/ledstrip.png) strip, including features such as pickup, atmosphere, melody, RGB colour control, voice control sensor, and audio spectrum. It can be presented in the form of neon lights, creating a unique visual effect.
 
 
 The Music Rhythm Pickup Ambient Melody RGB Sound Sensing Audio Spectrum Neon is an interactive device based on audio signals and LED strips that can be used in a variety of practical application scenarios. The following are some possible applications:
